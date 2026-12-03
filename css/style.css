@@ -127,6 +127,7 @@ a{color:var(--navy)}
 .float-actions a{display:grid;place-items:center;width:54px;height:54px;border-radius:50%;box-shadow:0 8px 22px rgba(0,0,0,.28);color:var(--white);transition:transform .25s var(--ease)}
 .float-actions a:active{transform:scale(.94)}
 .float-actions .wa{background:var(--whatsapp)}.float-actions .call{background:var(--navy);border:2px solid var(--accent)}
+.float-actions .fb,.float-actions .ig,.float-actions .map{background:var(--white);color:var(--navy);border:2px solid var(--accent)}.float-actions .ig svg{fill:none;stroke:currentColor;stroke-width:2}
 .float-actions svg{width:26px;height:26px;fill:currentColor}
 
 /* ---------- Hero ---------- */

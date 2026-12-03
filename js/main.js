@@ -56,6 +56,9 @@ const CLINIC = {
   whatsapp: "919740693485",
   email: "relish842@gmail.com",
   address: "1st Floor, No. 7 & 8, Muthanallur Cross, Sarjapur - Marathahalli Road, Dommasandra, Bengaluru, Karnataka 562125",
+  instagram: "https://www.instagram.com/relish_aesthatic_clinic/",
+  facebook: "https://www.facebook.com/people/Relish-Aesthatic-Clinic/61595497472901/",
+  map: "https://maps.google.com/maps?q=12.887539863586426%2C77.73880767822266&z=17&hl=en",
   formEndpoint: "https://script.google.com/macros/s/AKfycbwzGZIQmxytI5NG9McwcjljQ2Fp_0n3X8d9yHZSmXFLh0Ygcuj5ya1ozHOOT0tDgJHQ/exec", // Google Apps Script web app URL (ends with /exec)
   feedbackEndpoint: "https://script.google.com/macros/s/AKfycbxFi95aBueGE9pVQIVlMxH_izrIfQpyzKj19bbMFUYQ5EYCrmuBLMJxlPrNTnAe4SkAxA/exec", // Separate Apps Script web app URL for the feedback form (its own Google Sheet). Paste it here.
 };
@@ -80,6 +83,7 @@ if (document.getElementById("reviews") && CLINIC.feedbackEndpoint) {
     const t = el.dataset.clinicLink;
     if (t === "tel") el.href = "tel:" + CLINIC.phone.replace(/[^\d+]/g, "");
     if (t === "mailto") el.href = "mailto:" + CLINIC.email;
+    if (t === "ig" || t === "fb" || t === "map") el.href = CLINIC[{ ig: "instagram", fb: "facebook", map: "map" }[t]];
     if (t === "wa") el.href = "https://wa.me/" + CLINIC.whatsapp + "?text=" + encodeURIComponent("Hello, I'd like to book a consultation at " + CLINIC.name);
   });
 
